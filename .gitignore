@@ -3,33 +3,24 @@
 
 # Except:
 ## Sources
-!/.editorconfig
-!/extensions
+!/src
+!/test
 
 ## Git
 !/.gitattributes
 !/.gitignore
 !/.gitmodules
-
-## GitHub
-!/.github
-!/LICENSE*
 !/README*
+!/LICENSE*
 
 ## npm
-!/.*rc
 !/.*rc.js
 !/.*rc.yml
 !/.*rc.json
 !/gulpfile*
 !/package*
-!/pnpm*
+!/yarn*
 !/.*ignore
-!/.*config
-
-### Ignore `node_modules`:
-/**/node_modules/**
-/node_modules/**
 
 ## Travis CI
 !/.travis.yml
@@ -43,6 +34,3 @@
 ehthumbs.db
 Thumbs.db
 *~
-
-## Ignore log files
-*.log
